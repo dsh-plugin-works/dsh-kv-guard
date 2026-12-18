@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <mask id="kv-guard-gap">
+      <rect width="36" height="36" fill="#fff"/>
+      <path d="M16.7 19.4l4.4 0-2.1 2.8 1.7 0-3.5 4.5 1.2-3.4-2.6 0z" fill="#000"/>
+    </mask>
+  </defs>
+  <rect x="5" y="5" width="26" height="26" rx="6" fill="#e9eff8" stroke="#41658f" stroke-width="1.8"/>
+  <rect x="9.5" y="10" width="17" height="3.2" rx="1.6" fill="#41658f"/>
+  <rect x="9.5" y="15.4" width="12" height="3.2" rx="1.6" fill="#41658f"/>
+  <rect x="9.5" y="21.2" width="17" height="3.2" rx="1.6" fill="#41658f" mask="url(#kv-guard-gap)"/>
+  <path d="M17 19.8l-1.6 3h2.3l-1.1 3.1 3-4.1h-2.3l1.1-2z" fill="#e8a33d" stroke="#a86c14" stroke-width="0.75" stroke-linejoin="round"/>
+</svg>

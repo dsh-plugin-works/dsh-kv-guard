@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "KV cache guard",
+    "description": "Show an alert above the composer when a conversation request rewrites an earlier system prompt, tool schema, or message so the previous prompt prefix can no longer be reused from the provider's KV cache."
+  }
+}

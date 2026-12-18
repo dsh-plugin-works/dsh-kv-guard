@@ -1,0 +1,8 @@
+- insert:
+    - id: kv-guard
+      name: '@local/dsh-kv-guard'
+      config:
+        enabled: true
+        ignoreCompaction: true
+        minimumLostTokens: 0
+        maxAlertsPerSession: 8

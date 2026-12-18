@@ -1,0 +1,53 @@
+{
+  "name": "@local/dsh-kv-guard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Alerts when a conversation request rewrites the prompt prefix and risks busting the provider's KV cache.",
+  "license": "MIT",
+  "author": "DSH Plugin Works contributors",
+  "homepage": "https://github.com/dsh-plugin-works/dsh-kv-guard#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dsh-plugin-works/dsh-kv-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dsh-plugin-works/dsh-kv-guard/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "kv-cache",
+    "prompt-cache"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
